@@ -1,0 +1,1 @@
+Para evitar arquivos duplicados, as exportações finais estão nas pastas 04_Banners, 05_Institucional, 06_Carrossel e 07_Video. O painel de portfólio está na pasta 08_Portfolio.
